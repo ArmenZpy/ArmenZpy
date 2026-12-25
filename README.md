@@ -1,7 +1,8 @@
 # Захарян Армен Генрихович
 ### Junior Python Backend Developer (в поиске первой работы)
 
-📍 Красноярск | 📞 +7 (914) 950-76-98 | ✉️ armz8899@yandex.ru
+📍 Красноярск | 📞 +7 (914) 950-76-98 | ✉️ 	 Armen.zakharian.krsk@gmail.com
+
 💬 Telegram: [@Armz00001](https://t.me/Armz00001)
 
 ---
